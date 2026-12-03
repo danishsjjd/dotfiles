@@ -52,7 +52,9 @@ cask "android-file-transfer"
 cask "betterdisplay"
 # Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
